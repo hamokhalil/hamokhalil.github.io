@@ -1,28 +1,16 @@
 {
-  "versionCode": 47,
-  "versionName": "1.8.35",
-  "apkUrl": "https://hamokhalil.github.io/RIFAAH-v1.8.35.apk",
-  "sha256": "99581238491d0b419de604304d5e411090bd611e1f7aec2442281f913f21b149",
-  "size": 9212072,
-  "note": "تحديث: ويدجت الصلوات بقى بينزل كامل على ٣ أعمدة من غير قص، وأرقامه بقت تخينة.",
+  "versionCode": 48,
+  "versionName": "1.8.36",
+  "apkUrl": "https://hamokhalil.github.io/RIFAAH-v1.8.36.apk",
+  "sha256": "1c8d3c2ab989f7a9e19ae7993e7617641573980259ca22c5224889139d8f406a",
+  "size": 10131029,
+  "note": "تحديث: أذان وقت كل صلاة بأصوات تختارها، ونافذة فيها إلغاء، وويدجت بأرقام تخينة.",
   "patches": [
     {
-      "from": 44,
-      "url": "https://hamokhalil.github.io/patches/RIFAAH-44-to-47.patch",
-      "size": 3504730,
-      "sha256": "ed7ee4055358ac6d358006e264725f8646d1eb1245e43504108e9b373accba0f"
-    },
-    {
-      "from": 45,
-      "url": "https://hamokhalil.github.io/patches/RIFAAH-45-to-47.patch",
-      "size": 3496295,
-      "sha256": "a387b9456956a4f8610cc23513624194113c7ff7f00ed945cc0a7ad4c5345112"
-    },
-    {
-      "from": 46,
-      "url": "https://hamokhalil.github.io/patches/RIFAAH-46-to-47.patch",
-      "size": 3438367,
-      "sha256": "b64ac27cb00f8d4618d7b40925810b0a6b0b0064c9c160044cc8751defba1c8c"
+      "from": 47,
+      "url": "https://hamokhalil.github.io/patches/RIFAAH-47-to-48.patch",
+      "size": 4455783,
+      "sha256": "22c9d7683745a10078a69c22f75a9c7373b1e8fc0d0eb11fae4f8c754b115e94"
     }
   ]
 }
