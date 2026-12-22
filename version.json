@@ -1,16 +1,22 @@
 {
-  "versionCode": 45,
-  "versionName": "1.8.33",
-  "apkUrl": "https://hamokhalil.github.io/RIFAAH-v1.8.33.apk",
-  "sha256": "a2fbda46e98624838f224e434a9f1131ca730bf7aa479fb9b18dce5cd5525c63",
-  "size": 9181016,
-  "note": "تحديث: التحديثات بقت أصغر بكتير، والتطبيق بينزّل اللي اتغير بس.",
+  "versionCode": 46,
+  "versionName": "1.8.34",
+  "apkUrl": "https://hamokhalil.github.io/RIFAAH-v1.8.34.apk",
+  "sha256": "47c06999f25d497334669faacdce6c1fcfbb69c13753971a16fc283a806ed63a",
+  "size": 9182396,
+  "note": "تحديث: نافذة التحديث بقت تقول حجم التنزيل بالظبط قبل ما تبدأ.",
   "patches": [
     {
       "from": 44,
-      "url": "https://hamokhalil.github.io/patches/RIFAAH-44-to-45.patch",
-      "size": 3444107,
-      "sha256": "c95f1436db0dedb1f33dbe212add8323103463701b2ac635fac5f0cc6ba7afda"
+      "url": "https://hamokhalil.github.io/patches/RIFAAH-44-to-46.patch",
+      "size": 3463770,
+      "sha256": "951a12c360f103cadcbdb818e6d436b6ea679803cdf596adca13b6c947e0289b"
+    },
+    {
+      "from": 45,
+      "url": "https://hamokhalil.github.io/patches/RIFAAH-45-to-46.patch",
+      "size": 3458761,
+      "sha256": "76250823e25d56d1c4d67abbb553271075975d6c623219258daed26fd857aeb1"
     }
   ]
 }
