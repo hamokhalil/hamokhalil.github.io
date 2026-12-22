@@ -1,8 +1,8 @@
 {
-  "versionCode": 43,
-  "versionName": "1.8.31",
-  "apkUrl": "https://hamokhalil.github.io/RIFAAH-v1.8.31.apk",
-  "sha256": "acce814fc6c4d4bdbf1ef2b6647dae865bcba19eee3ab4f6774d9577db793817",
-  "size": 9171740,
-  "note": "خيار جديد في الإعدادات يسمح للمنبّه الدقيق عشان عدّاد الودجت ينتقل في وقته بالظبط."
+  "versionCode": 44,
+  "versionName": "1.8.32",
+  "apkUrl": "https://hamokhalil.github.io/RIFAAH-v1.8.32.apk",
+  "sha256": "df92720e47bb95025d90b25921bb465ed2e2ecdd9a6b6a7159c5cd9372058701",
+  "size": 9172136,
+  "note": "تحديث: عدّاد الويدجت ينتقل في وقته، خيار المنبّه الدقيق، وتأمين التحديث الداخلي."
 }
