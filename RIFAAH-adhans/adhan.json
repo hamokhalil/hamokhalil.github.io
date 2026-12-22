@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "adhans": [
+    {
+      "id": "rifaat",
+      "name": "محمد رفعت",
+      "country": "مصر",
+      "flag": "🇪🇬",
+      "url": "https://hamokhalil.github.io/RIFAAH-adhans/rifaat.mp3",
+      "size": 407680,
+      "sha256": "39964e1b6df88cfc30e66ca18cbc8efe5829fbf82d24210ebddc3d435eebd96c",
+      "seconds": 203
+    },
+    {
+      "id": "qatami",
+      "name": "ناصر القطامي",
+      "country": "الكويت",
+      "flag": "🇰🇼",
+      "url": "https://hamokhalil.github.io/RIFAAH-adhans/qatami.mp3",
+      "size": 900657,
+      "sha256": "7d4a908213173ca2bd2166c0bd3164897623d202a0a5f589eadda50ab898d012",
+      "seconds": 135
+    },
+    {
+      "id": "madinah",
+      "name": "أذان المدينة",
+      "country": "السعودية",
+      "flag": "🇸🇦",
+      "url": "https://hamokhalil.github.io/RIFAAH-adhans/madinah.mp3",
+      "size": 563672,
+      "sha256": "d4085827cd4cd0d51b4b598af9ac4905191b0e90429d689265293b47420a79ad",
+      "seconds": 281
+    },
+    {
+      "id": "makkah",
+      "name": "أذان مكة",
+      "country": "السعودية",
+      "flag": "🇸🇦",
+      "url": "https://hamokhalil.github.io/RIFAAH-adhans/makkah.mp3",
+      "size": 352384,
+      "sha256": "d6a23227b0be76ec6633e7f8d20507c0e5b9893dc14d9c81d43a43743d981024",
+      "seconds": 175
+    }
+  ]
+}
