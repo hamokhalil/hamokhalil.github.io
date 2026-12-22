@@ -1,8 +1,8 @@
 {
-  "versionCode": 39,
-  "versionName": "1.8.27",
-  "apkUrl": "https://hamokhalil.github.io/RIFAAH-v1.8.27.apk",
-  "sha256": "072e5912ee42e31ec0fbbaa32424d75130d9938afa87b7d4538fd0ec34a69030",
-  "size": 9161552,
-  "note": "إصلاح شاشة القبلة، وإشعار «صلِّ على النبي» بقى يظهر فوق التطبيقات، والتنقل بين القرآن والصلوات بقى أسرع."
+  "versionCode": 40,
+  "versionName": "1.8.28",
+  "apkUrl": "https://hamokhalil.github.io/RIFAAH-v1.8.28.apk",
+  "sha256": "29332f1ced522808f893dbff60c0568c74a4a277e2980ec0215bd9fc64683b85",
+  "size": 9168716,
+  "note": "تحديث: إشعار الأذكار كل نصف ساعة مع وقت هدوء بالليل، وإصلاح عدّاد الويدجت."
 }
