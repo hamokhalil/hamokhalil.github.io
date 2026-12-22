@@ -1,8 +1,8 @@
 {
-  "versionCode": 40,
-  "versionName": "1.8.28",
-  "apkUrl": "https://hamokhalil.github.io/RIFAAH-v1.8.28.apk",
-  "sha256": "29332f1ced522808f893dbff60c0568c74a4a277e2980ec0215bd9fc64683b85",
-  "size": 9168716,
-  "note": "تحديث: إشعار الأذكار كل نصف ساعة مع وقت هدوء بالليل، وإصلاح عدّاد الويدجت."
+  "versionCode": 41,
+  "versionName": "1.8.29",
+  "apkUrl": "https://hamokhalil.github.io/RIFAAH-v1.8.29.apk",
+  "sha256": "fb3ceb042a9d71727b5f8fb52d1400a6e679c4ffbdf22a22bd0fb91e1c6ab564",
+  "size": 9169640,
+  "note": "إصلاح: التطبيق كان بيقفل عند الفتح، والويدجت كان بيفضى. النسخة دي بتصلح الاتنين."
 }
