@@ -1,8 +1,8 @@
 {
-  "versionCode": 38,
-  "versionName": "1.8.26",
-  "apkUrl": "https://hamokhalil.github.io/RIFAAH-v1.8.26.apk",
-  "sha256": "9c3f1d8932ec7e7d4c16a003bf0c4151c3e74f8c4cdf5abc7bf106c915e3b973",
-  "size": 9161244,
-  "note": "فيه إصدار جديد من تطبيق رِفْعَة، يُفضّل تحديث التطبيق للاستفادة من التحسينات الجديدة."
+  "versionCode": 39,
+  "versionName": "1.8.27",
+  "apkUrl": "https://hamokhalil.github.io/RIFAAH-v1.8.27.apk",
+  "sha256": "072e5912ee42e31ec0fbbaa32424d75130d9938afa87b7d4538fd0ec34a69030",
+  "size": 9161552,
+  "note": "إصلاح شاشة القبلة، وإشعار «صلِّ على النبي» بقى يظهر فوق التطبيقات، والتنقل بين القرآن والصلوات بقى أسرع."
 }
