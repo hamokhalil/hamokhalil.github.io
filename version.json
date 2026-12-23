@@ -1,22 +1,16 @@
 {
-  "versionCode": 60,
-  "versionName": "1.8.48",
-  "apkUrl": "https://hamokhalil.github.io/RIFAAH-v1.8.48.apk",
-  "sha256": "3b128df9ac2a4dea5d3d320ec13425236a448848a208ab9b78e1e13722fd77b9",
-  "size": 10914503,
-  "note": "تحديث: الإشعارات بقت توصلك والتطبيق مقفول — رسالة من رِفْعَة توصل بصوت وعلى شاشة القفل، وتلاقيها جوه التطبيق ورا الجرس.",
+  "versionCode": 62,
+  "versionName": "1.8.50",
+  "apkUrl": "https://hamokhalil.github.io/RIFAAH-v1.8.50.apk",
+  "sha256": "e6b2781897bd667009ff0d13d5d124507652b581bbf843176de71fe22496f092",
+  "size": 10917427,
+  "note": "تحديث: كارت التحديث مابقاش يقف — لو نافذة التثبيت ما ظهرتش فيه زرار «تثبيت» وزرار «فتح الملف للتثبيت». ورسالة الإشعار بتظهر كاملة في الجرس.",
   "patches": [
     {
-      "from": 57,
-      "url": "https://hamokhalil.github.io/patches/RIFAAH-57-to-60.patch",
-      "size": 4204092,
-      "sha256": "c1f5453538a1aea240766ca2e0b995cb1f2a09ad7eced536107ede389ecf0b45"
-    },
-    {
-      "from": 59,
-      "url": "https://hamokhalil.github.io/patches/RIFAAH-59-to-60.patch",
-      "size": 3470221,
-      "sha256": "434ed6ccf890554dd8f9d38a5c64bb4462bd4fa5ed2f0f0e8986a50f5958a542"
+      "from": 60,
+      "url": "https://hamokhalil.github.io/patches/RIFAAH-60-to-62.patch",
+      "size": 3553446,
+      "sha256": "6133113d250d4277698f8ede8d30efe5cb21f4811c6afa7588af5426afc3a155"
     }
   ]
 }
