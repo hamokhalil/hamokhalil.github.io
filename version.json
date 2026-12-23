@@ -1,16 +1,16 @@
 {
   "versionCode": 54,
-  "versionName": "1.8.42",
-  "apkUrl": "https://hamokhalil.github.io/RIFAAH-v1.8.42.apk",
-  "sha256": "ad62e64007378c6fc7ce85d855f075aa0074d16a408f2d4058ba01c64a290c3d",
-  "size": 10378061,
-  "note": "تحديث: شاشة أذونات عند التشغيل بخمسة أذونات، بزر تخطٍّ وتذكير في الصفحة الرئيسية، وشريط تنقل أوضح.",
+  "versionName": "1.8.43",
+  "apkUrl": "https://hamokhalil.github.io/RIFAAH-v1.8.43.apk",
+  "sha256": "55bb04c88f1117eeeca3e63f5c8e90b1bd706f1b6df4f70af50687dfa9e169d9",
+  "size": 10392525,
+  "note": "تحديث: شاشة الأذان الكاملة وقت الصلاة بآية من القرآن وزر نسخ، وكارت إشعار أبسط زي التطبيقات التانية، وشاشة الأذونات أوضح في الوضع الليلي.",
   "patches": [
     {
-      "from": 53,
-      "url": "https://hamokhalil.github.io/patches/RIFAAH-53-to-54.patch",
-      "size": 3567884,
-      "sha256": "5fdfce80c2dac81769703467cbbc8d6c8238b8a5dd0294c512f677957a0e5093"
+      "from": 54,
+      "url": "https://hamokhalil.github.io/patches/RIFAAH-54-to-55.patch",
+      "size": 3623294,
+      "sha256": "7ee31b17dae5d219de07eacb049f0c623abd9c624f0e2b8cb93d7fce6d25a6ac"
     }
   ]
 }
