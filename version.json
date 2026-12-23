@@ -1,16 +1,16 @@
 {
-  "versionCode": 64,
-  "versionName": "1.8.52",
-  "apkUrl": "https://hamokhalil.github.io/RIFAAH-v1.8.52.apk",
-  "sha256": "ae2b895bd6a6ed272dfc37c71b991c577060d48b0b21490900b9af04a08ffe14",
-  "size": 11228837,
-  "note": "تحديث: الصلاة الجاية بقت في الإشعارات كسطر هادي من غير صوت — اسمها ووقتها وعدّاد بيتحرك لوحده. وكارت التحديث بقى يفتح نافذة التثبيت لوحده زي الأول.",
+  "versionCode": 65,
+  "versionName": "1.8.53",
+  "apkUrl": "https://hamokhalil.github.io/RIFAAH-v1.8.53.apk",
+  "sha256": "8bb86dabf6603ddf7e8031ff5f61b97eb63a06a3e46ea83612879b29aef0472f",
+  "size": 11244581,
+  "note": "تحديث: إشعار الصلاة الجاية بقى كارت مرسوم في الشريط — أيقونة رِفْعَة، اسم الصلاة ووقتها، وعدّاد بيتحرك لوحده. وشاشة الإشعارات بقت بتحفظ كل إشعار جالك، بعدّاد للي مقريتهوش و«عرض الكل».",
   "patches": [
     {
-      "from": 63,
-      "url": "https://hamokhalil.github.io/patches/RIFAAH-63-to-64.patch",
-      "size": 4305096,
-      "sha256": "04f1c08a9e090b5f028af1d7972093469e31307a75ae692fd295768323064719"
+      "from": 64,
+      "url": "https://hamokhalil.github.io/patches/RIFAAH-64-to-65.patch",
+      "size": 3637079,
+      "sha256": "deae07fa9805b2bbbec9320ea0c52efca19300e9bf8a0c4d9b50e75849076723"
     }
   ]
 }
