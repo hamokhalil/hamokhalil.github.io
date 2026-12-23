@@ -1,16 +1,16 @@
 {
-  "versionCode": 48,
-  "versionName": "1.8.36",
-  "apkUrl": "https://hamokhalil.github.io/RIFAAH-v1.8.36.apk",
-  "sha256": "1c8d3c2ab989f7a9e19ae7993e7617641573980259ca22c5224889139d8f406a",
-  "size": 10131029,
-  "note": "تحديث: أذان وقت كل صلاة بأصوات تختارها، ونافذة فيها إلغاء، وويدجت بأرقام تخينة.",
+  "versionCode": 52,
+  "versionName": "1.8.40",
+  "apkUrl": "https://hamokhalil.github.io/RIFAAH-v1.8.40.apk",
+  "sha256": "27d11ca786f838efffa1a5c159e065387bfe4cea08fa70910fd40aae43e28d23",
+  "size": 10140477,
+  "note": "تحديث: زر «جرّب الأذان» في الصفحة، وكارت أذان جديد بعنوان سطر واحد وزر إلغاء عريض، وأذونات الأذان كلها في مكان واحد في الإعدادات.",
   "patches": [
     {
-      "from": 47,
-      "url": "https://hamokhalil.github.io/patches/RIFAAH-47-to-48.patch",
-      "size": 4455783,
-      "sha256": "22c9d7683745a10078a69c22f75a9c7373b1e8fc0d0eb11fae4f8c754b115e94"
+      "from": 51,
+      "url": "https://hamokhalil.github.io/patches/RIFAAH-51-to-52.patch",
+      "size": 3515506,
+      "sha256": "9bdeec8208bdfba352001da4e8654b9128b613a10bbf50ae937c05a41bb159cc"
     }
   ]
 }
