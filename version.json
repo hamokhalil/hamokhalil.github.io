@@ -1,16 +1,16 @@
 {
-  "versionCode": 56,
-  "versionName": "1.8.44",
-  "apkUrl": "https://hamokhalil.github.io/RIFAAH-v1.8.44.apk",
-  "sha256": "87785d55e4e21e73873f048373106547040708235c7c767b09192ea9a26002d1",
-  "size": 10395541,
-  "note": "تحديث: البوابة مش هترجع تاني لما الأذونات الإجبارية تكون مفعّلة، وأذونات إجباري واختياري واضحة، وتنبيه قبل الدخول من غيرها.",
+  "versionCode": 57,
+  "versionName": "1.8.45",
+  "apkUrl": "https://hamokhalil.github.io/RIFAAH-v1.8.45.apk",
+  "sha256": "bbccd1ace436a062053d0cdd510ce05c1f684a15e92a2ce76cc036a0badeab3e",
+  "size": 10397541,
+  "note": "تحديث: التثبيت بقى من جلسة النظام مباشرة، والتطبيق بيتأكد من حجم الملف وبصمته ويجرّب تاني لو التنزيل اتقطع.",
   "patches": [
     {
-      "from": 55,
-      "url": "https://hamokhalil.github.io/patches/RIFAAH-55-to-56.patch",
-      "size": 3533998,
-      "sha256": "e3f6306f9c5b67373dc30c5d97b27be116570fddce445006908487b9b9dbfc92"
+      "from": 56,
+      "url": "https://hamokhalil.github.io/patches/RIFAAH-56-to-57.patch",
+      "size": 3454409,
+      "sha256": "6f3f6c60ff2efb6c29a8a0c83621b96ae49bca391466b7dacf21e25415045197"
     }
   ]
 }
