@@ -1,16 +1,16 @@
 {
-  "versionCode": 52,
-  "versionName": "1.8.40",
-  "apkUrl": "https://hamokhalil.github.io/RIFAAH-v1.8.40.apk",
-  "sha256": "27d11ca786f838efffa1a5c159e065387bfe4cea08fa70910fd40aae43e28d23",
-  "size": 10140477,
-  "note": "تحديث: زر «جرّب الأذان» في الصفحة، وكارت أذان جديد بعنوان سطر واحد وزر إلغاء عريض، وأذونات الأذان كلها في مكان واحد في الإعدادات.",
+  "versionCode": 53,
+  "versionName": "1.8.41",
+  "apkUrl": "https://hamokhalil.github.io/RIFAAH-v1.8.41.apk",
+  "sha256": "0267c2ea9edd1eab790c0007757ae9b3fb41a31631a4c10fe475a338629fccc9",
+  "size": 10368169,
+  "note": "تحديث: كارت الأذان بألوان رِفعة وبشكل أوضح، وشريط التنقل في كل التبويبات، وأوسمة جديدة للدرجات السبع.",
   "patches": [
     {
-      "from": 51,
-      "url": "https://hamokhalil.github.io/patches/RIFAAH-51-to-52.patch",
-      "size": 3515506,
-      "sha256": "9bdeec8208bdfba352001da4e8654b9128b613a10bbf50ae937c05a41bb159cc"
+      "from": 52,
+      "url": "https://hamokhalil.github.io/patches/RIFAAH-52-to-53.patch",
+      "size": 4296890,
+      "sha256": "916929bffce9557299b885dc0b244129d0c450324f9446aa4853968b32cde958"
     }
   ]
 }
