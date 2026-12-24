@@ -1,16 +1,16 @@
 {
-  "versionCode": 77,
-  "versionName": "1.8.65",
-  "apkUrl": "https://hamokhalil.github.io/RIFAAH-v1.8.65.apk",
-  "sha256": "8fe03ba24d5ec043d9335ba4f581ca99e4dcae511e61d96ba872764c2b1f5e92",
-  "size": 11714358,
-  "note": "تحديث: نافذة تأكيد التثبيت بقت تظهر لما تدوس «تفعيل التحديث التلقائي»، وبعدها التحديثات بتنزل لوحدها.",
+  "versionCode": 79,
+  "versionName": "1.8.67",
+  "apkUrl": "https://hamokhalil.github.io/RIFAAH-v1.8.67.apk",
+  "sha256": "3d18adb037b32644be22fcc15ab62dc2655906bf0eef92fa4f2cc02e9ce63347",
+  "size": 11720662,
+  "note": "تحديث: إصلاح جذري للتحديث — نافذة تأكيد التثبيت بقت تظهر، والتطبيق بيسجّل بالظبط إيه اللي النظام بيرجّعه، وسطر تشخيص كامل في الإعدادات.",
   "patches": [
     {
-      "from": 76,
-      "url": "https://hamokhalil.github.io/patches/RIFAAH-76-to-77.patch",
-      "size": 3526619,
-      "sha256": "b8341f871df27c75951457c39ac2b2a826c9a618be0618b8037f305d72fd4313"
+      "from": 77,
+      "url": "https://hamokhalil.github.io/patches/RIFAAH-77-to-79.patch",
+      "size": 3593549,
+      "sha256": "74f0602387508fe0853b92c3fb2e447598f28bbe1ed99ac9ce341fe3744ad8df"
     }
   ]
 }
