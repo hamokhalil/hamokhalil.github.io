@@ -1,22 +1,22 @@
 {
-  "versionCode": 80,
-  "versionName": "1.8.68",
-  "apkUrl": "https://hamokhalil.github.io/RIFAAH-v1.8.68.apk",
-  "sha256": "fab3f25aef84d163570aad8401cf38f6c898aff4e15512877bfde8b378f9ff1f",
-  "size": 11722170,
-  "note": "تحديث: نتيجة «معلّق» بقى ليها دايمًا سبب مكتوب — مش started=false من غير سبب. وملء الشاشة في قراءة القرآن بقى من فوق لتحت للحيط، وبيغطي مكان النوتش، والنص مش بيدخل تحته، والخروج بزر أو بزرار الرجوع.",
+  "versionCode": 81,
+  "versionName": "1.8.69",
+  "apkUrl": "https://hamokhalil.github.io/RIFAAH-v1.8.69.apk",
+  "sha256": "029a677284f183ec8fcc1f607a05d97db6b814cc0870b25efe974d2ea14cf061",
+  "size": 11736051,
+  "note": "تحديث: ويدجيت جديدة «آية اليوم» ٤×٢ — نفس آية اليوم اللي في التطبيق، بتتغير لوحدها مع تغيير التاريخ، وزرار «تفسير الآية» بيفتح تفسير نفس الآية. والاختبار اللي كان بيفشل بعد نص الليل كان غلطة في الاختبار نفسه مش في التطبيق.",
   "patches": [
+    {
+      "from": 80,
+      "url": "https://hamokhalil.github.io/patches/RIFAAH-80-to-81.patch",
+      "size": 3618914,
+      "sha256": "141cab5ee63dc1cc640e196fd16864175d5b5ecf2b2c8fab6fce402b7ec7828a"
+    },
     {
       "from": 79,
       "url": "https://hamokhalil.github.io/patches/RIFAAH-79-to-80.patch",
       "size": 3611633,
       "sha256": "5498325cfa575b41c1c7f278af358edaf10e3027932f9acc78f2015f287674c9"
-    },
-    {
-      "from": 77,
-      "url": "https://hamokhalil.github.io/patches/RIFAAH-77-to-79.patch",
-      "size": 3593549,
-      "sha256": "74f0602387508fe0853b92c3fb2e447598f28bbe1ed99ac9ce341fe3744ad8df"
     }
   ]
 }
