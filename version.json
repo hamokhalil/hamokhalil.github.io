@@ -1,16 +1,16 @@
 {
-  "versionCode": 71,
-  "versionName": "1.8.59",
-  "apkUrl": "https://hamokhalil.github.io/RIFAAH-v1.8.59.apk",
-  "sha256": "2570b0c85a8575617f79fc68f637a644c39b76bdaf6b1533eafa038ec8f4a1e2",
-  "size": 11417073,
+  "versionCode": 72,
+  "versionName": "1.8.60",
+  "apkUrl": "https://hamokhalil.github.io/RIFAAH-v1.8.60.apk",
+  "sha256": "497c96fbdad61015d788678368b750690755a062eed4c632a314a38c30d03e64",
+  "size": 11699250,
   "note": "تحديث: التطبيق بقى يحدّث نفسه لوحده من غير أي كارت، ورسالة Update Success!! 🤯 بعد التحديث، وسطر المطوّر في «عن التطبيق».",
   "patches": [
     {
-      "from": 70,
-      "url": "https://hamokhalil.github.io/patches/RIFAAH-70-to-71.patch",
-      "size": 3586200,
-      "sha256": "6b3a8ebed9763a77897145b40772af08a926017b93c9224e2975708cdecb3215"
+      "from": 71,
+      "url": "https://hamokhalil.github.io/patches/RIFAAH-71-to-72.patch",
+      "size": 327255,
+      "sha256": "7f331d41c550fd502ef6d0a57c658ab5322f5deb19025e5ada539fb8e984fd4e"
     }
   ]
 }
