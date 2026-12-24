@@ -1,16 +1,16 @@
 {
-  "versionCode": 75,
-  "versionName": "1.8.63",
-  "apkUrl": "https://hamokhalil.github.io/RIFAAH-v1.8.63.apk",
-  "sha256": "d6d412a187fc46f2b74d4ee567fc0986badaaec6e73a151e67df7c8b73f8ec04",
-  "size": 11711006,
-  "note": "تحديث: التطبيق بقى يفعّل التحديث التلقائي بنفسه — دوسة واحدة على «تفعيل التحديث التلقائي» وبعدها التحديثات بتنزل لوحدها. وتنبيه قبل كل صلاة.",
+  "versionCode": 76,
+  "versionName": "1.8.64",
+  "apkUrl": "https://hamokhalil.github.io/RIFAAH-v1.8.64.apk",
+  "sha256": "9541b568078d4287c07279c884dd8d7b8fa3faf0ac6183710e57948f4fd7efb5",
+  "size": 11713226,
+  "note": "تحديث: «تفعيل التحديث التلقائي» بقى بيفضل ظاهر لحد ما يشتغل، وبيقوله سبب الرفض بالظبط.",
   "patches": [
     {
-      "from": 74,
-      "url": "https://hamokhalil.github.io/patches/RIFAAH-74-to-75.patch",
-      "size": 3620850,
-      "sha256": "dc442376eac61bc16e2ad1947df9f5bb5bc620c9eed0ad542f17cb61f29d34d3"
+      "from": 75,
+      "url": "https://hamokhalil.github.io/patches/RIFAAH-75-to-76.patch",
+      "size": 3556561,
+      "sha256": "c98245707cefae7c157b97f5f7c952924ccce2e8d1fff0ba021a8e2048db08b7"
     }
   ]
 }
