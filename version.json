@@ -1,11 +1,17 @@
 {
-  "versionCode": 79,
-  "versionName": "1.8.67",
-  "apkUrl": "https://hamokhalil.github.io/RIFAAH-v1.8.67.apk",
-  "sha256": "3d18adb037b32644be22fcc15ab62dc2655906bf0eef92fa4f2cc02e9ce63347",
-  "size": 11720662,
-  "note": "تحديث: إصلاح جذري للتحديث — نافذة تأكيد التثبيت بقت تظهر، والتطبيق بيسجّل بالظبط إيه اللي النظام بيرجّعه، وسطر تشخيص كامل في الإعدادات.",
+  "versionCode": 80,
+  "versionName": "1.8.68",
+  "apkUrl": "https://hamokhalil.github.io/RIFAAH-v1.8.68.apk",
+  "sha256": "fab3f25aef84d163570aad8401cf38f6c898aff4e15512877bfde8b378f9ff1f",
+  "size": 11722170,
+  "note": "تحديث: نتيجة «معلّق» بقى ليها دايمًا سبب مكتوب — مش started=false من غير سبب. وملء الشاشة في قراءة القرآن بقى من فوق لتحت للحيط، وبيغطي مكان النوتش، والنص مش بيدخل تحته، والخروج بزر أو بزرار الرجوع.",
   "patches": [
+    {
+      "from": 79,
+      "url": "https://hamokhalil.github.io/patches/RIFAAH-79-to-80.patch",
+      "size": 3611633,
+      "sha256": "5498325cfa575b41c1c7f278af358edaf10e3027932f9acc78f2015f287674c9"
+    },
     {
       "from": 77,
       "url": "https://hamokhalil.github.io/patches/RIFAAH-77-to-79.patch",
