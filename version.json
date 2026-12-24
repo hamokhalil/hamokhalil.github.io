@@ -1,16 +1,16 @@
 {
-  "versionCode": 72,
-  "versionName": "1.8.60",
-  "apkUrl": "https://hamokhalil.github.io/RIFAAH-v1.8.60.apk",
-  "sha256": "497c96fbdad61015d788678368b750690755a062eed4c632a314a38c30d03e64",
-  "size": 11699250,
-  "note": "تحديث: التطبيق بقى يحدّث نفسه لوحده من غير أي كارت، ورسالة Update Success!! 🤯 بعد التحديث، وسطر المطوّر في «عن التطبيق».",
+  "versionCode": 73,
+  "versionName": "1.8.61",
+  "apkUrl": "https://hamokhalil.github.io/RIFAAH-v1.8.61.apk",
+  "sha256": "52ba50716fc31e56cebc03df08b71fe2dbda307c146b65df55c1b6fefadee42e",
+  "size": 11705362,
+  "note": "تحديث: تنبيه قبل كل صلاة بمدة تختارها، وتقدر تقفله أو تغيّر المدة وصوت التنبيه من الإعدادات. وتحديثات بقيت أصغر.",
   "patches": [
     {
-      "from": 71,
-      "url": "https://hamokhalil.github.io/patches/RIFAAH-71-to-72.patch",
-      "size": 3914662,
-      "sha256": "1dc3929a9c30e1215dc56ec40d4b523cb0915acafe3e5222577a448a90d64565"
+      "from": 72,
+      "url": "https://hamokhalil.github.io/patches/RIFAAH-72-to-73.patch",
+      "size": 3593183,
+      "sha256": "0aa1a8db5f691fea3c19b07a3cef608bdc4fe4bf6310860189bf6780baea1256"
     }
   ]
 }
