@@ -1,16 +1,16 @@
 {
-  "versionCode": 66,
-  "versionName": "1.8.54",
-  "apkUrl": "https://hamokhalil.github.io/RIFAAH-v1.8.54.apk",
-  "sha256": "6028758f2317c5535ed2a85ecc2c6c9bf303a1b04a93f1a8fae6aedebda72f2e",
-  "size": 11245625,
-  "note": "تحديث: كارت الصلاة الجاية بقى هو الإشعار نفسه — أيقونة واحدة، ومقفول بيبان سطر واحد فيه اسم الصلاة ووقتها والعدّاد.",
+  "versionCode": 70,
+  "versionName": "1.8.58",
+  "apkUrl": "https://hamokhalil.github.io/RIFAAH-v1.8.58.apk",
+  "sha256": "83889e61cff3a49daf525ddb4116f04e48eb1426364c456c177984777534d1ca",
+  "size": 11412237,
+  "note": "تحديث: الأيقونة الجديدة، وصفحة الأذان بقت تفتح والموبايل مفتوح، وإيقاف الأذان بزرار الصوت، وسطر الصلاة الجاية رجع يظهر بعد التحديث.",
   "patches": [
     {
-      "from": 65,
-      "url": "https://hamokhalil.github.io/patches/RIFAAH-65-to-66.patch",
-      "size": 3522761,
-      "sha256": "6d0c481bec15666bd9b507f65458dea997a97dfcd89de30f758104839b52851f"
+      "from": 69,
+      "url": "https://hamokhalil.github.io/patches/RIFAAH-69-to-70.patch",
+      "size": 4216183,
+      "sha256": "1a7ad3963c4013202bc0c1de8140af9142d597d03459765830336a5865627bf5"
     }
   ]
 }
