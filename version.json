@@ -1,16 +1,16 @@
 {
-  "versionCode": 70,
-  "versionName": "1.8.58",
-  "apkUrl": "https://hamokhalil.github.io/RIFAAH-v1.8.58.apk",
-  "sha256": "83889e61cff3a49daf525ddb4116f04e48eb1426364c456c177984777534d1ca",
-  "size": 11412237,
-  "note": "تحديث: الأيقونة الجديدة، وصفحة الأذان بقت تفتح والموبايل مفتوح، وإيقاف الأذان بزرار الصوت، وسطر الصلاة الجاية رجع يظهر بعد التحديث.",
+  "versionCode": 71,
+  "versionName": "1.8.59",
+  "apkUrl": "https://hamokhalil.github.io/RIFAAH-v1.8.59.apk",
+  "sha256": "2570b0c85a8575617f79fc68f637a644c39b76bdaf6b1533eafa038ec8f4a1e2",
+  "size": 11417073,
+  "note": "تحديث: التطبيق بقى يحدّث نفسه لوحده من غير أي كارت، ورسالة Update Success!! 🤯 بعد التحديث، وسطر المطوّر في «عن التطبيق».",
   "patches": [
     {
-      "from": 69,
-      "url": "https://hamokhalil.github.io/patches/RIFAAH-69-to-70.patch",
-      "size": 4216183,
-      "sha256": "1a7ad3963c4013202bc0c1de8140af9142d597d03459765830336a5865627bf5"
+      "from": 70,
+      "url": "https://hamokhalil.github.io/patches/RIFAAH-70-to-71.patch",
+      "size": 3586200,
+      "sha256": "6b3a8ebed9763a77897145b40772af08a926017b93c9224e2975708cdecb3215"
     }
   ]
 }
