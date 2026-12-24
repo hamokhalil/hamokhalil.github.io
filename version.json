@@ -1,22 +1,22 @@
 {
-  "versionCode": 82,
-  "versionName": "1.8.70",
-  "apkUrl": "https://hamokhalil.github.io/RIFAAH-v1.8.70.apk",
-  "sha256": "b0e9254524c400ac53e0a2610e1cfffe1919f01e924e1555ddb70da3e3df46da",
-  "size": 11735022,
-  "note": "تحديث: ويدجيت «آية اليوم» بقت تملأ الخلية كلها — الخلفية الكريمي بتغطي الويدجيت من فوق لتحت حتى لو التطبيق على الوضع الليلي، والمحتوى في النص، وشيب التاريخ مش بيتقص، وحجم الآية بيكبر مع حجم الخلية.",
+  "versionCode": 83,
+  "versionName": "1.8.71",
+  "apkUrl": "https://hamokhalil.github.io/RIFAAH-v1.8.71.apk",
+  "sha256": "edaf8c09c6f742fe2f9c374cf4950c5bace376ae958bd351017e5927c0ea3137",
+  "size": 11735014,
+  "note": "تحديث: ويدجيت «آية اليوم» رجعت تتحمّل — إصلاح العنصر اللي كان بيمنع الويدجيت من الظهور، مع الخلفية الكريمي اللي بتملأ الخلية والمحتوى في النص.",
   "patches": [
+    {
+      "from": 82,
+      "url": "https://hamokhalil.github.io/patches/RIFAAH-82-to-83.patch",
+      "size": 7153,
+      "sha256": "ed85113acc1bb1370d7b4aad4d0d4b681ddd636e38f1d30f8de96cb365d40e32"
+    },
     {
       "from": 81,
       "url": "https://hamokhalil.github.io/patches/RIFAAH-81-to-82.patch",
       "size": 3548364,
       "sha256": "f504ce55182c5b147a673f86d681c7162a8b4236fa649a877cdba8981a37fd2d"
-    },
-    {
-      "from": 80,
-      "url": "https://hamokhalil.github.io/patches/RIFAAH-80-to-81.patch",
-      "size": 3618914,
-      "sha256": "141cab5ee63dc1cc640e196fd16864175d5b5ecf2b2c8fab6fce402b7ec7828a"
     }
   ]
 }
