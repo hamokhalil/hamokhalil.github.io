@@ -1,22 +1,22 @@
 {
-  "versionCode": 91,
-  "versionName": "1.8.79",
-  "apkUrl": "https://hamokhalil.github.io/RIFAAH-v1.8.79.apk",
-  "sha256": "787494074a40a4ffdbe308421c5b42868163b8cbc71bc9a5cc25368f0e0ae7da",
-  "size": 11736222,
-  "note": "تحديثين: (١) كارت الصلوات بقى بلوك واحد متراص في نص الخلية — مفيش فراغ في النص بين العدّاد وصف الصلوات. (٢) التحديث الصامت بيحاول الأول في كل مرة، والكارت ما بيظهرش غير لما المحاولة الصامتة تفشل فعلاً لنفس النسخة، ومرة واحدة بس.",
+  "versionCode": 92,
+  "versionName": "1.8.80",
+  "apkUrl": "https://hamokhalil.github.io/RIFAAH-v1.8.80.apk",
+  "sha256": "eb9c4cb54b83e976cf8405618ccbee809c8cb5a003b5eae9ba1a455de8c2fce4",
+  "size": 11738002,
+  "note": "نظام التحديث: فحص توقيع الـAPK قبل التثبيت (لو التوقيع مختلف بيتوقف بسبب واضح بدل خطأ غامض)، وحفظ مكانه (الصفحة والسطر والموضع) واستعادته بعد ما التحديث يعيد تشغيل التطبيق، ومحاولة dontKillApp الرسمية.",
   "patches": [
+    {
+      "from": 91,
+      "url": "https://hamokhalil.github.io/patches/RIFAAH-91-to-92.patch",
+      "size": 3531655,
+      "sha256": "85c9c7faabe1414692e822fbed63cbbeb203a22cc8d115b1e2c64a21adad8842"
+    },
     {
       "from": 90,
       "url": "https://hamokhalil.github.io/patches/RIFAAH-90-to-91.patch",
       "size": 3521217,
       "sha256": "d7a9890b8119b261ba440eadd811ca5b0633c9fc353314054255ac3610f412aa"
-    },
-    {
-      "from": 89,
-      "url": "https://hamokhalil.github.io/patches/RIFAAH-89-to-90.patch",
-      "size": 27044,
-      "sha256": "c8a59b7eb72e12768e94052aa3ce016c79f8e352782a907887a735e2dc06510e"
     }
   ]
 }
