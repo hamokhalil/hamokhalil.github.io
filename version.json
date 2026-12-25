@@ -1,22 +1,22 @@
 {
-  "versionCode": 94,
-  "versionName": "1.8.82",
-  "apkUrl": "https://hamokhalil.github.io/RIFAAH-v1.8.82.apk",
-  "sha256": "5dae50a960966d7d66abb29f001ff6f644ad9260ed0084d11cba57a99ce0172b",
-  "size": 11738122,
-  "note": "(١) الودجت بقت بتبدأ من أول الكارت — اتشال الفراغ اللي كان فوق المحتوى. (٢) ارتفاع الكارت بقى على مقاس المرجع مش على مقاس الخلية، فمفيش مساحة ميتة. (٣) ثواني العد التنازلي بقت رقمين.",
+  "versionCode": 95,
+  "versionName": "1.8.83",
+  "apkUrl": "https://hamokhalil.github.io/RIFAAH-v1.8.83.apk",
+  "sha256": "1957db113fbf1405c4755d667df430daab95e2124941c3bae0079b8108d2c5af",
+  "size": 11737738,
+  "note": "(١) ارتفاع كارت الودجت بقى على نسبة المرجع (٣.٢:١) مش على مقاس الخلية. (٢) المحتوى بقى ملزوق في أول الكارت بدل ما يكون في النص. (٣) التغييرين اتنفذوا كأوامر RemoteViews عشان يوصلوا للودجت الموجود من غير ما تشيله وتضيفه من جديد. (٤) أرقام الودجت في اللانشر بقت ٤×٢ فلو عايز صفين بدل تلاتة شيله وأضفه مرة واحدة.",
   "patches": [
+    {
+      "from": 94,
+      "url": "https://hamokhalil.github.io/patches/RIFAAH-94-to-95.patch",
+      "size": 3508884,
+      "sha256": "8cc637471365618546b62b0e05ab9df0f5f6d9c239aaba855106b460bf0f945a"
+    },
     {
       "from": 93,
       "url": "https://hamokhalil.github.io/patches/RIFAAH-93-to-94.patch",
       "size": 3458413,
       "sha256": "331e5dfafc1a2895ca0cd2dd95fd66d404db041ba02bea84179ce6065f4a4722"
-    },
-    {
-      "from": 92,
-      "url": "https://hamokhalil.github.io/patches/RIFAAH-92-to-93.patch",
-      "size": 3488487,
-      "sha256": "1622ea2f7a592deb3616f63a1df435573324986aa5c638b8de4fbac765159e66"
     }
   ]
 }
