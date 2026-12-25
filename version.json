@@ -1,22 +1,22 @@
 {
-  "versionCode": 89,
-  "versionName": "1.8.77",
-  "apkUrl": "https://hamokhalil.github.io/RIFAAH-v1.8.77.apk",
-  "sha256": "5e292a1a913b6ec8f16acf813ff9cd9f260b0f23f9c9b8f1fe8c6bab30d5f99d",
-  "size": 11735522,
-  "note": "تحديث: الكارت بقى بنفس مقاس الويدجت التاني في اللقطة — ٤×٢ — والمحتوى مالي الكارت من فوق لتحت: اسم الصلاة والوقت الباقي أكبر، وصف الصلوات على عرض الكارت كله، وسطر المدينة والتاريخ فوق.",
+  "versionCode": 90,
+  "versionName": "1.8.78",
+  "apkUrl": "https://hamokhalil.github.io/RIFAAH-v1.8.78.apk",
+  "sha256": "387366a947a6b59ce380fe03b3fef179cdeea001b1698a9da00f4af6aee5dfa9",
+  "size": 11735526,
+  "note": "تجربة (probe) لموضوع مقاس الويدجت: نزّلت أرضية المقاس من 110dp لـ40dp عشان اللانشر يسمح بخلية صفين. التصميم والخطوط والألوان زي ما هي، وكارت آية اليوم ما اتلمسش.",
   "patches": [
+    {
+      "from": 89,
+      "url": "https://hamokhalil.github.io/patches/RIFAAH-89-to-90.patch",
+      "size": 27044,
+      "sha256": "c8a59b7eb72e12768e94052aa3ce016c79f8e352782a907887a735e2dc06510e"
+    },
     {
       "from": 88,
       "url": "https://hamokhalil.github.io/patches/RIFAAH-88-to-89.patch",
       "size": 3423019,
       "sha256": "0955d4c1ec00921dec815a2ad81146df65054104f7119e70ac069dbc58f591b7"
-    },
-    {
-      "from": 87,
-      "url": "https://hamokhalil.github.io/patches/RIFAAH-87-to-88.patch",
-      "size": 3503678,
-      "sha256": "327c778024a33014bd9c5aa0fe989b6fd04f049b89af48b20fc398c2110d6d60"
     }
   ]
 }
