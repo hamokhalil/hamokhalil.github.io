@@ -1,22 +1,22 @@
 {
-  "versionCode": 84,
-  "versionName": "1.8.72",
-  "apkUrl": "https://hamokhalil.github.io/RIFAAH-v1.8.72.apk",
-  "sha256": "748f0843524f953a69ea93a7017fdc3c7ff6b183d9b056edb0e6e5117c074dce",
-  "size": 11735466,
-  "note": "تحديث: التحديث الخفي بقى بيجرّب كل ما تفتح التطبيق (مش أول تشغيل بس)، وويدجيت «آية اليوم» بيتحدث لوحده بعد التحديث من غير ما تشيله وتحطه تاني.",
+  "versionCode": 85,
+  "versionName": "1.8.73",
+  "apkUrl": "https://hamokhalil.github.io/RIFAAH-v1.8.73.apk",
+  "sha256": "fa365c7e6cda4745883187b32d4580d037c559ffe529b10b811eb4439786942e",
+  "size": 11735462,
+  "note": "تحديث: الاختبارات الكاملة بقت بتشتغل على GitHub Actions، وحجم ذاكرة الاختبار بقى إعداد مش رقم ثابت، فالفريق يقدر يشغّل الـ624 اختبار على أي ماكينة من غير ما تقع.",
   "patches": [
+    {
+      "from": 84,
+      "url": "https://hamokhalil.github.io/patches/RIFAAH-84-to-85.patch",
+      "size": 21154,
+      "sha256": "6c7f7b9166cd5da8655396bfac566fb073aa19b3aae49da17ddf28c6d40924f1"
+    },
     {
       "from": 83,
       "url": "https://hamokhalil.github.io/patches/RIFAAH-83-to-84.patch",
       "size": 3521602,
       "sha256": "09b3e706f4a379777071def8dbed94eb30b044adafe05f3062740e6331fbad3d"
-    },
-    {
-      "from": 82,
-      "url": "https://hamokhalil.github.io/patches/RIFAAH-82-to-83.patch",
-      "size": 7153,
-      "sha256": "ed85113acc1bb1370d7b4aad4d0d4b681ddd636e38f1d30f8de96cb365d40e32"
     }
   ]
 }
