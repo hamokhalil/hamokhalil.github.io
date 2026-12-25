@@ -1,22 +1,22 @@
 {
-  "versionCode": 85,
-  "versionName": "1.8.73",
-  "apkUrl": "https://hamokhalil.github.io/RIFAAH-v1.8.73.apk",
-  "sha256": "fa365c7e6cda4745883187b32d4580d037c559ffe529b10b811eb4439786942e",
-  "size": 11735462,
-  "note": "تحديث: الاختبارات الكاملة بقت بتشتغل على GitHub Actions، وحجم ذاكرة الاختبار بقى إعداد مش رقم ثابت، فالفريق يقدر يشغّل الـ624 اختبار على أي ماكينة من غير ما تقع.",
+  "versionCode": 86,
+  "versionName": "1.8.74",
+  "apkUrl": "https://hamokhalil.github.io/RIFAAH-v1.8.74.apk",
+  "sha256": "f1f2b728b24631aaabb6078cc99c87d488428ad39126300a6eb98c7e133fdf7c",
+  "size": 11735526,
+  "note": "تحديث: الويدجيت بقى مقاسه على قد الكارت بالظبط — ٤×٢، مش بياخد مساحة زيادة تحت المحتوى، والشكل نفسه زي ما هو.",
   "patches": [
+    {
+      "from": 85,
+      "url": "https://hamokhalil.github.io/patches/RIFAAH-85-to-86.patch",
+      "size": 22863,
+      "sha256": "cd1b7c4314fb0c4f87f4fbf4bb873aabbdcc2682d1582a982d072ac3763435ac"
+    },
     {
       "from": 84,
       "url": "https://hamokhalil.github.io/patches/RIFAAH-84-to-85.patch",
       "size": 21154,
       "sha256": "6c7f7b9166cd5da8655396bfac566fb073aa19b3aae49da17ddf28c6d40924f1"
-    },
-    {
-      "from": 83,
-      "url": "https://hamokhalil.github.io/patches/RIFAAH-83-to-84.patch",
-      "size": 3521602,
-      "sha256": "09b3e706f4a379777071def8dbed94eb30b044adafe05f3062740e6331fbad3d"
     }
   ]
 }
