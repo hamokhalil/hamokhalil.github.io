@@ -1,22 +1,22 @@
 {
-  "versionCode": 95,
-  "versionName": "1.8.83",
-  "apkUrl": "https://hamokhalil.github.io/RIFAAH-v1.8.83.apk",
-  "sha256": "1957db113fbf1405c4755d667df430daab95e2124941c3bae0079b8108d2c5af",
-  "size": 11737738,
-  "note": "(١) ارتفاع كارت الودجت بقى على نسبة المرجع (٣.٢:١) مش على مقاس الخلية. (٢) المحتوى بقى ملزوق في أول الكارت بدل ما يكون في النص. (٣) التغييرين اتنفذوا كأوامر RemoteViews عشان يوصلوا للودجت الموجود من غير ما تشيله وتضيفه من جديد. (٤) أرقام الودجت في اللانشر بقت ٤×٢ فلو عايز صفين بدل تلاتة شيله وأضفه مرة واحدة.",
+  "versionCode": 96,
+  "versionName": "1.8.84",
+  "apkUrl": "https://hamokhalil.github.io/RIFAAH-v1.8.84.apk",
+  "sha256": "8d3e18930adc991ee157e3844d67277c2b36c63c04cb77572af2ed3d28912771",
+  "size": 11737878,
+  "note": "(١) الكارت بقى بنسبة ٢.١٢:١ زي ما طلبت، ومش بيتمدد مع الخلية. (٢) أيقونة التنبيه بقت تفتح إعدادات تنبيهات الصلاة جوه التطبيق. (٣) خلفية السما والهلال زي ما هما. (٤) أضفت اختبارات للودجت بتقيس النسبة والتثبيت والمقاس الأصغر.",
   "patches": [
+    {
+      "from": 95,
+      "url": "https://hamokhalil.github.io/patches/RIFAAH-95-to-96.patch",
+      "size": 3459411,
+      "sha256": "a5d787952039ac15a4052eda2f9e73de380914d932432ce8b1e5ecd4ef507d6c"
+    },
     {
       "from": 94,
       "url": "https://hamokhalil.github.io/patches/RIFAAH-94-to-95.patch",
       "size": 3508884,
       "sha256": "8cc637471365618546b62b0e05ab9df0f5f6d9c239aaba855106b460bf0f945a"
-    },
-    {
-      "from": 93,
-      "url": "https://hamokhalil.github.io/patches/RIFAAH-93-to-94.patch",
-      "size": 3458413,
-      "sha256": "331e5dfafc1a2895ca0cd2dd95fd66d404db041ba02bea84179ce6065f4a4722"
     }
   ]
 }
