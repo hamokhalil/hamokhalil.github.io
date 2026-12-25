@@ -1,22 +1,22 @@
 {
-  "versionCode": 87,
-  "versionName": "1.8.75",
-  "apkUrl": "https://hamokhalil.github.io/RIFAAH-v1.8.75.apk",
-  "sha256": "2531fe3772237fdcc01e9dff7c8adbe071e01661d2ec54da4e4c0179f1d73411",
-  "size": 11735514,
-  "note": "تحديث: كارت الصلوات بقى بيكبر جوه نفس الخلية ٤×٢ — النص كله كبر معاه (اسم الصلاة، الوقت الباقي، المدينة والتاريخ، ومواقيت الصلوات)، والكارت بقى مالّي الخلية بدل ما يسيب فراغ تحته.",
+  "versionCode": 88,
+  "versionName": "1.8.76",
+  "apkUrl": "https://hamokhalil.github.io/RIFAAH-v1.8.76.apk",
+  "sha256": "b95e26afffac375e7b8467377194f6ab282b406e91634a8548c77b1f8a31b5ba",
+  "size": 11735462,
+  "note": "تحديث: كارت الصلوات بقى بياخد طول الخلية زي ما تكبّرها — ٤×٢ أو ٤×٣ أو ٤×٤ — والكارت والخلفية بيملوا الخلية كلها والنص في النص، ومش بيرجع لشريط صغير فوق. كارت آية اليوم نفس الحاجة.",
   "patches": [
+    {
+      "from": 87,
+      "url": "https://hamokhalil.github.io/patches/RIFAAH-87-to-88.patch",
+      "size": 3503678,
+      "sha256": "327c778024a33014bd9c5aa0fe989b6fd04f049b89af48b20fc398c2110d6d60"
+    },
     {
       "from": 86,
       "url": "https://hamokhalil.github.io/patches/RIFAAH-86-to-87.patch",
       "size": 3483734,
       "sha256": "296ffeb34af64ccbe7952fdc5eaeddb55d3044cc9fbf2d7f6e9bddadd1505130"
-    },
-    {
-      "from": 85,
-      "url": "https://hamokhalil.github.io/patches/RIFAAH-85-to-86.patch",
-      "size": 22863,
-      "sha256": "cd1b7c4314fb0c4f87f4fbf4bb873aabbdcc2682d1582a982d072ac3763435ac"
     }
   ]
 }
