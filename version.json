@@ -1,22 +1,22 @@
 {
-  "versionCode": 92,
-  "versionName": "1.8.80",
-  "apkUrl": "https://hamokhalil.github.io/RIFAAH-v1.8.80.apk",
-  "sha256": "eb9c4cb54b83e976cf8405618ccbee809c8cb5a003b5eae9ba1a455de8c2fce4",
-  "size": 11738002,
-  "note": "نظام التحديث: فحص توقيع الـAPK قبل التثبيت (لو التوقيع مختلف بيتوقف بسبب واضح بدل خطأ غامض)، وحفظ مكانه (الصفحة والسطر والموضع) واستعادته بعد ما التحديث يعيد تشغيل التطبيق، ومحاولة dontKillApp الرسمية.",
+  "versionCode": 93,
+  "versionName": "1.8.81",
+  "apkUrl": "https://hamokhalil.github.io/RIFAAH-v1.8.81.apk",
+  "sha256": "c70ca2f833d589f6a46f55d401ab0cbcbf0ad5d2eb86de9ab5277b6aab426f89",
+  "size": 11738238,
+  "note": "(١) كل أذونات شاشة الدخول بقت اختيارية — «السماح بالكل» بيطلبها واحد ورا التاني و«تخطي» بيدخل على طول، ومفيش حاجة بتمنع الدخول. (٢) «متابعة القراءة» مش بتظهر غير لما يكون قعد في المصحف ٤٠ ثانية فعليًا.",
   "patches": [
+    {
+      "from": 92,
+      "url": "https://hamokhalil.github.io/patches/RIFAAH-92-to-93.patch",
+      "size": 3488487,
+      "sha256": "1622ea2f7a592deb3616f63a1df435573324986aa5c638b8de4fbac765159e66"
+    },
     {
       "from": 91,
       "url": "https://hamokhalil.github.io/patches/RIFAAH-91-to-92.patch",
       "size": 3531655,
       "sha256": "85c9c7faabe1414692e822fbed63cbbeb203a22cc8d115b1e2c64a21adad8842"
-    },
-    {
-      "from": 90,
-      "url": "https://hamokhalil.github.io/patches/RIFAAH-90-to-91.patch",
-      "size": 3521217,
-      "sha256": "d7a9890b8119b261ba440eadd811ca5b0633c9fc353314054255ac3610f412aa"
     }
   ]
 }
