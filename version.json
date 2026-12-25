@@ -1,22 +1,22 @@
 {
-  "versionCode": 93,
-  "versionName": "1.8.81",
-  "apkUrl": "https://hamokhalil.github.io/RIFAAH-v1.8.81.apk",
-  "sha256": "c70ca2f833d589f6a46f55d401ab0cbcbf0ad5d2eb86de9ab5277b6aab426f89",
-  "size": 11738238,
-  "note": "(١) كل أذونات شاشة الدخول بقت اختيارية — «السماح بالكل» بيطلبها واحد ورا التاني و«تخطي» بيدخل على طول، ومفيش حاجة بتمنع الدخول. (٢) «متابعة القراءة» مش بتظهر غير لما يكون قعد في المصحف ٤٠ ثانية فعليًا.",
+  "versionCode": 94,
+  "versionName": "1.8.82",
+  "apkUrl": "https://hamokhalil.github.io/RIFAAH-v1.8.82.apk",
+  "sha256": "5dae50a960966d7d66abb29f001ff6f644ad9260ed0084d11cba57a99ce0172b",
+  "size": 11738122,
+  "note": "(١) الودجت بقت بتبدأ من أول الكارت — اتشال الفراغ اللي كان فوق المحتوى. (٢) ارتفاع الكارت بقى على مقاس المرجع مش على مقاس الخلية، فمفيش مساحة ميتة. (٣) ثواني العد التنازلي بقت رقمين.",
   "patches": [
+    {
+      "from": 93,
+      "url": "https://hamokhalil.github.io/patches/RIFAAH-93-to-94.patch",
+      "size": 3458413,
+      "sha256": "331e5dfafc1a2895ca0cd2dd95fd66d404db041ba02bea84179ce6065f4a4722"
+    },
     {
       "from": 92,
       "url": "https://hamokhalil.github.io/patches/RIFAAH-92-to-93.patch",
       "size": 3488487,
       "sha256": "1622ea2f7a592deb3616f63a1df435573324986aa5c638b8de4fbac765159e66"
-    },
-    {
-      "from": 91,
-      "url": "https://hamokhalil.github.io/patches/RIFAAH-91-to-92.patch",
-      "size": 3531655,
-      "sha256": "85c9c7faabe1414692e822fbed63cbbeb203a22cc8d115b1e2c64a21adad8842"
     }
   ]
 }
