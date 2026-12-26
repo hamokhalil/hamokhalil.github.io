@@ -1,22 +1,22 @@
 {
-  "versionCode": 97,
-  "versionName": "1.8.85",
-  "apkUrl": "https://hamokhalil.github.io/RIFAAH-v1.8.85.apk",
-  "sha256": "b3e21e4c7560a938d77fe322e62e86d356316932bbc3a7b1e008e7c3a6993f50",
-  "size": 11738282,
-  "note": "(١) التحديث بقى يسجّل نفسه مالك التحديث على أندرويد ١٤+ (المسار الرسمي) عشان التحديثات اللي بعده تبقى من غير أي نافذة. (٢) الودجت بيتحدّث لوحده بعد إعادة تشغيل الهاتف. (٣) معالجة نافذة النظام لو ظهرت زي ما هي.",
+  "versionCode": 98,
+  "versionName": "1.8.86",
+  "apkUrl": "https://hamokhalil.github.io/RIFAAH-v1.8.86.apk",
+  "sha256": "1af7dd354c9a96c5cfbf9eb2a3efaa6cba1d6c333aee98a3e2e258a34d111b3d",
+  "size": 11756394,
+  "note": "إضافة «تشخيص» في الإعدادات: شاشة بتقرا من جهازك مقاس ويدجت الصلاة وعدد الويدجت، وحالة كل صلاحية، وبيانات الجهاز، وآخر محاولة تحديث — وزرار بينسخ النص كله.",
   "patches": [
+    {
+      "from": 97,
+      "url": "https://hamokhalil.github.io/patches/RIFAAH-97-to-98.patch",
+      "size": 3677801,
+      "sha256": "67b139f0a3f810fdb6f12a7c1d7c8dd3fa8a421529b821a88d874fb2383fb9ee"
+    },
     {
       "from": 96,
       "url": "https://hamokhalil.github.io/patches/RIFAAH-96-to-97.patch",
       "size": 3311765,
       "sha256": "c397ba20745c99f4cc64fee43844f1de0084eb1b74697adf71e69e58373dbcdf"
-    },
-    {
-      "from": 95,
-      "url": "https://hamokhalil.github.io/patches/RIFAAH-95-to-96.patch",
-      "size": 3459411,
-      "sha256": "a5d787952039ac15a4052eda2f9e73de380914d932432ce8b1e5ecd4ef507d6c"
     }
   ]
 }
