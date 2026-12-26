@@ -1,22 +1,22 @@
 {
-  "versionCode": 96,
-  "versionName": "1.8.84",
-  "apkUrl": "https://hamokhalil.github.io/RIFAAH-v1.8.84.apk",
-  "sha256": "8d3e18930adc991ee157e3844d67277c2b36c63c04cb77572af2ed3d28912771",
-  "size": 11737878,
-  "note": "(١) الكارت بقى بنسبة ٢.١٢:١ زي ما طلبت، ومش بيتمدد مع الخلية. (٢) أيقونة التنبيه بقت تفتح إعدادات تنبيهات الصلاة جوه التطبيق. (٣) خلفية السما والهلال زي ما هما. (٤) أضفت اختبارات للودجت بتقيس النسبة والتثبيت والمقاس الأصغر.",
+  "versionCode": 97,
+  "versionName": "1.8.85",
+  "apkUrl": "https://hamokhalil.github.io/RIFAAH-v1.8.85.apk",
+  "sha256": "b3e21e4c7560a938d77fe322e62e86d356316932bbc3a7b1e008e7c3a6993f50",
+  "size": 11738282,
+  "note": "(١) التحديث بقى يسجّل نفسه مالك التحديث على أندرويد ١٤+ (المسار الرسمي) عشان التحديثات اللي بعده تبقى من غير أي نافذة. (٢) الودجت بيتحدّث لوحده بعد إعادة تشغيل الهاتف. (٣) معالجة نافذة النظام لو ظهرت زي ما هي.",
   "patches": [
+    {
+      "from": 96,
+      "url": "https://hamokhalil.github.io/patches/RIFAAH-96-to-97.patch",
+      "size": 3311765,
+      "sha256": "c397ba20745c99f4cc64fee43844f1de0084eb1b74697adf71e69e58373dbcdf"
+    },
     {
       "from": 95,
       "url": "https://hamokhalil.github.io/patches/RIFAAH-95-to-96.patch",
       "size": 3459411,
       "sha256": "a5d787952039ac15a4052eda2f9e73de380914d932432ce8b1e5ecd4ef507d6c"
-    },
-    {
-      "from": 94,
-      "url": "https://hamokhalil.github.io/patches/RIFAAH-94-to-95.patch",
-      "size": 3508884,
-      "sha256": "8cc637471365618546b62b0e05ab9df0f5f6d9c239aaba855106b460bf0f945a"
     }
   ]
 }
