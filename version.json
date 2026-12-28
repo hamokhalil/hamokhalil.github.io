@@ -1,22 +1,22 @@
 {
-  "versionCode": 98,
-  "versionName": "1.8.86",
-  "apkUrl": "https://hamokhalil.github.io/RIFAAH-v1.8.86.apk",
-  "sha256": "1af7dd354c9a96c5cfbf9eb2a3efaa6cba1d6c333aee98a3e2e258a34d111b3d",
-  "size": 11756394,
-  "note": "إضافة «تشخيص» في الإعدادات: شاشة بتقرا من جهازك مقاس ويدجت الصلاة وعدد الويدجت، وحالة كل صلاحية، وبيانات الجهاز، وآخر محاولة تحديث — وزرار بينسخ النص كله.",
+  "versionCode": 99,
+  "versionName": "1.8.87",
+  "apkUrl": "https://hamokhalil.github.io/RIFAAH-v1.8.87.apk",
+  "sha256": "f72259ae4599dca5612365adb279495259a70e6f71beebd8db0368f876894471",
+  "size": 11756454,
+  "note": "ويدجت الصلاة بقى بيتبني على حجم الخلية اللي هو مرسوم فيها فعلًا، فصف المواقيت ما بقاش يقع من تحت. ونص الكارت بقى ما بيتأثرش بمقياس خط الهاتف. (وشاشة «تشخيص» في الإعدادات من الإصدار اللي فات.)",
   "patches": [
+    {
+      "from": 98,
+      "url": "https://hamokhalil.github.io/patches/RIFAAH-98-to-99.patch",
+      "size": 3527571,
+      "sha256": "0c1a155fe4e6ebe99eac616f1b4c3941f4fe46d2ab48f7b19dc3bd4db70a16af"
+    },
     {
       "from": 97,
       "url": "https://hamokhalil.github.io/patches/RIFAAH-97-to-98.patch",
       "size": 3677801,
       "sha256": "67b139f0a3f810fdb6f12a7c1d7c8dd3fa8a421529b821a88d874fb2383fb9ee"
-    },
-    {
-      "from": 96,
-      "url": "https://hamokhalil.github.io/patches/RIFAAH-96-to-97.patch",
-      "size": 3311765,
-      "sha256": "c397ba20745c99f4cc64fee43844f1de0084eb1b74697adf71e69e58373dbcdf"
     }
   ]
 }
