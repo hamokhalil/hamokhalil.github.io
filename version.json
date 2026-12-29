@@ -1,22 +1,22 @@
 {
-  "versionCode": 99,
-  "versionName": "1.8.87",
-  "apkUrl": "https://hamokhalil.github.io/RIFAAH-v1.8.87.apk",
-  "sha256": "f72259ae4599dca5612365adb279495259a70e6f71beebd8db0368f876894471",
-  "size": 11756454,
-  "note": "ويدجت الصلاة بقى بيتبني على حجم الخلية اللي هو مرسوم فيها فعلًا، فصف المواقيت ما بقاش يقع من تحت. ونص الكارت بقى ما بيتأثرش بمقياس خط الهاتف. (وشاشة «تشخيص» في الإعدادات من الإصدار اللي فات.)",
-  "patches": [
-    {
-      "from": 98,
-      "url": "https://hamokhalil.github.io/patches/RIFAAH-98-to-99.patch",
-      "size": 3527571,
-      "sha256": "0c1a155fe4e6ebe99eac616f1b4c3941f4fe46d2ab48f7b19dc3bd4db70a16af"
-    },
-    {
-      "from": 97,
-      "url": "https://hamokhalil.github.io/patches/RIFAAH-97-to-98.patch",
-      "size": 3677801,
-      "sha256": "67b139f0a3f810fdb6f12a7c1d7c8dd3fa8a421529b821a88d874fb2383fb9ee"
-    }
-  ]
+ "versionCode": 102,
+ "versionName": "1.8.90",
+ "apkUrl": "https://hamokhalil.github.io/RIFAAH-v1.8.90.apk",
+ "sha256": "9daf78724f11bbef7ac8a3bef3218f9289c21b517ed765b1d7762101df2d1d0c",
+ "size": 11894614,
+ "note": "التطبيق بقى يشتغل على أندرويد ٧ و٨.٠ (كان بينزل وبعدين يقفل). وتنزيل التحديث بقى محدود أثناء التنزيل نفسه، والأذان لو تحديثه فشل بيرجّع التسجيل القديم. والأوسمة بقت تقول الحقيقة: أي ملف بيدّعي إنه صادر من المطور وهو مش موقّع بيترفض. وكمان مواقيت البلاد اللي مفيش فيها ليل بقت مرتبة، وتقدر تختار القاعدة من الإعدادات. مصر ما اتغيّرتش.",
+ "patches": [
+  {
+   "from": 101,
+   "url": "https://hamokhalil.github.io/patches/RIFAAH-101-to-102.patch",
+   "size": 4523569,
+   "sha256": "50b006e8534a99f11ff2c48163e69ac8e9bd5dff6994dfc2114a8770fb2e5558"
+  },
+  {
+   "from": 99,
+   "url": "https://hamokhalil.github.io/patches/RIFAAH-99-to-102.patch",
+   "size": 4527249,
+   "sha256": "e198647b9b709f346f272ee99e7114e92f0e454c9e44500ce83f76d4175cd718"
+  }
+ ]
 }
