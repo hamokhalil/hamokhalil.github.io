@@ -1,22 +1,28 @@
 {
- "versionCode": 102,
- "versionName": "1.8.90",
- "apkUrl": "https://hamokhalil.github.io/RIFAAH-v1.8.90.apk",
- "sha256": "9daf78724f11bbef7ac8a3bef3218f9289c21b517ed765b1d7762101df2d1d0c",
- "size": 11894614,
- "note": "التطبيق بقى يشتغل على أندرويد ٧ و٨.٠ (كان بينزل وبعدين يقفل). وتنزيل التحديث بقى محدود أثناء التنزيل نفسه، والأذان لو تحديثه فشل بيرجّع التسجيل القديم. والأوسمة بقت تقول الحقيقة: أي ملف بيدّعي إنه صادر من المطور وهو مش موقّع بيترفض. وكمان مواقيت البلاد اللي مفيش فيها ليل بقت مرتبة، وتقدر تختار القاعدة من الإعدادات. مصر ما اتغيّرتش.",
- "patches": [
-  {
-   "from": 101,
-   "url": "https://hamokhalil.github.io/patches/RIFAAH-101-to-102.patch",
-   "size": 4523569,
-   "sha256": "50b006e8534a99f11ff2c48163e69ac8e9bd5dff6994dfc2114a8770fb2e5558"
-  },
-  {
-   "from": 99,
-   "url": "https://hamokhalil.github.io/patches/RIFAAH-99-to-102.patch",
-   "size": 4527249,
-   "sha256": "e198647b9b709f346f272ee99e7114e92f0e454c9e44500ce83f76d4175cd718"
-  }
- ]
+  "versionCode": 106,
+  "versionName": "1.8.94",
+  "apkUrl": "https://hamokhalil.github.io/RIFAAH-v1.8.94.apk",
+  "sha256": "256fc79eed66859e1775744857f408f86170982739c2673cd05eff73a7f613b6",
+  "size": 11954433,
+  "note": "نظام صلاة كامل: تسجيل الصلوات الخمس بحالاتها الست وتعديل أي يوم سابق، وإحصائيات دقيقة (يوم/أسبوع/شهر/سنة، نسبة الالتزام، السلاسل)، ومساري شارات مستقلين للصلاة والورد مع شارة مركبة، وتذكيرات لكل صلاة (قبلها وبوقتها وبعدها) مع تذكير الورد. النسخ الاحتياطي بقى يحمل سجل الصلوات.",
+  "patches": [
+    {
+      "from": 102,
+      "url": "https://hamokhalil.github.io/patches/RIFAAH-102-to-106.patch",
+      "size": 3700041,
+      "sha256": "58807c26111ccd815262a9ce6b1fbd0ad34f9a6779ad8348b7b561d5d19f86cb"
+    },
+    {
+      "from": 101,
+      "url": "https://hamokhalil.github.io/patches/RIFAAH-101-to-102.patch",
+      "size": 4523569,
+      "sha256": "50b006e8534a99f11ff2c48163e69ac8e9bd5dff6994dfc2114a8770fb2e5558"
+    },
+    {
+      "from": 99,
+      "url": "https://hamokhalil.github.io/patches/RIFAAH-99-to-102.patch",
+      "size": 4527249,
+      "sha256": "e198647b9b709f346f272ee99e7114e92f0e454c9e44500ce83f76d4175cd718"
+    }
+  ]
 }
